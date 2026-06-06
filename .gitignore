@@ -1,0 +1,4 @@
+# ignore save files 
+sky_harvest_save.json 
+__pycache__/ 
+*.pyc 
